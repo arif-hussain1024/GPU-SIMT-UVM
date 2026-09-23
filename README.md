@@ -1,7 +1,7 @@
 ## Author
 
 **Arif Hussain**
-M.S. Electrical and Computer Engineering, University of Florida
+| M.S. Electrical and Computer Engineering, University of Florida
 
 # Simplified GPU SIMT Core with Memory Coalescing — UVM Verification
 
