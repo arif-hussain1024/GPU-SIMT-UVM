@@ -1,0 +1,17 @@
+simv
+simv.daidir/
+csrc/
+*.log
+*.vpd
+*.vcd
+*.fsdb
+*.shm/
+DVEfiles/
+urgReport/
+xcelium.d/
+INCA_libs/
+xrun.*
+work/
+transcript
+vsim.wlf
+.inter.vpd.uvm
