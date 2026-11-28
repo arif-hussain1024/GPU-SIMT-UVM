@@ -3,7 +3,7 @@
 **Arif Hussain**
 | M.S. Electrical and Computer Engineering, University of Florida
 
-# Simplified GPU SIMT Core with Memory Coalescing — UVM Verification
+# Simplified GPU SIMT Core with Memory Deduplication — UVM Verification
 
 A parameterized GPU streaming multiprocessor (SM) core implementing SIMT execution, warp scheduling, thread divergence/reconvergence, memory coalescing, shared memory with bank conflicts, and barrier synchronization — fully verified with a UVM testbench.
 
